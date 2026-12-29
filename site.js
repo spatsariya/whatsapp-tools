@@ -89,7 +89,7 @@ async function loadLatestPublicRelease(){
       resolved[id]=url;
     }
     // Do not replace a newer, cached HTML link with an older API response.
-    const current='1.0.18'.split('.').map(Number);
+    const current='1.0.19'.split('.').map(Number);
     const next=version.split('.').map(Number);
     for(let i=0;i<3;i++){
       if(next[i]<current[i])return;
