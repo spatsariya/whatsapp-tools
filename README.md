@@ -36,10 +36,12 @@ Each release includes SHA-256 checksums so you can verify your download.
 ![WhatsApp Tools with three example accounts](assets/workspace.png)
 
 - **Separate accounts.** Name, tag, search and reorder them, with unread counts in the sidebar.
+- **WhatsApp links.** Click a WhatsApp link in your browser and choose which account opens it.
 - **Your choice of permissions.** Set notifications, camera and microphone for each account.
 - **Lower memory use.** Unload accounts you aren't using and keep their login for later.
 - **[Broadcast Studio](https://spatsariya.github.io/whatsapp-tools/broadcast-studio.html).** Import contacts, write one message and personalize it for each person.
 - **[Saved replies](https://spatsariya.github.io/whatsapp-tools/whatsapp-reply-templates.html).** Paste a message and get the matching reply, based on your keywords and hours.
+- **Backups.** Save your lists, campaigns, templates and rules to a file, and restore them later.
 
 You always review a message and press Send yourself. The app never sends messages automatically.
 

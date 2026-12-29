@@ -61,7 +61,7 @@ async function loadLatestPublicRelease(){
       resolved[id]=url;
     }
     // Do not replace a newer, cached HTML link with an older API response.
-    const current='1.0.16'.split('.').map(Number);
+    const current='1.0.17'.split('.').map(Number);
     const next=version.split('.').map(Number);
     for(let i=0;i<3;i++){
       if(next[i]<current[i])return;
@@ -76,8 +76,6 @@ async function loadLatestPublicRelease(){
     if(footnote)footnote.textContent='Version '+version;
     const notes=document.getElementById('release-notes-link');
     if(notes)notes.href='https://github.com/spatsariya/whatsapp-tools/releases/tag/'+encodeURIComponent(release.tag_name);
-    // Everything in the "next version" section ships with the first release after 1.0.16.
-    if(version!=='1.0.16'&&$('next-label'))$('next-label').textContent='New in WhatsApp Tools';
     const ld=document.getElementById('app-jsonld');
     if(ld){try{const data=JSON.parse(ld.textContent);const app=data['@graph']?.find(entry=>entry['@type']==='SoftwareApplication');if(app)app.softwareVersion=version;ld.textContent=JSON.stringify(data)}catch{}}
   }catch{
