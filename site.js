@@ -14,15 +14,15 @@ if(spaces.length){spaces.forEach(s=>s.querySelector('button').addEventListener('
 
 // Phones get a readable close-up of the same screen.
 const views={
-  workspace:['workspace',612,740,'WhatsApp Tools with three example accounts in the sidebar and overview'],
-  accounts:['account-controls',960,1450,'Account settings with a name, phone number, tag and individual permissions'],
-  broadcast:['broadcast',808,1120,'Broadcast Studio with a contact list, a message and its personalized preview'],
-  history:['campaign-history',680,588,'Campaign history with sent and skipped counts and follow-up buttons'],
-  links:['link-window',880,924,'Choose an account dialog for a WhatsApp link, listing three example accounts'],
-  backup:['backup',1186,700,'App preferences with update checks and buttons to save or restore a backup']
+  workspace:['workspace','WhatsApp Tools with three example accounts in the sidebar and overview'],
+  accounts:['account-controls','Account settings with a name, phone number, tag and individual permissions'],
+  broadcast:['broadcast','Broadcast Studio with a contact list, a message and its personalized preview'],
+  history:['campaign-history','Campaign history with sent and skipped counts and follow-up buttons'],
+  links:['link-window','Choose an account dialog for a WhatsApp link, listing three example accounts'],
+  backup:['backup','App preferences with update checks and buttons to save or restore a backup']
 };
 const viewButtons=[...document.querySelectorAll('[data-view]')];
-viewButtons.forEach(b=>b.addEventListener('click',()=>{const [name,w,h,alt]=views[b.dataset.view],shot=$('product-screenshot'),small=$('product-small');small.width=w;small.height=h;small.srcset=`assets/${name}-small.webp`;shot.src=`assets/${name}.png`;shot.alt=alt;press(viewButtons,b)}));
+viewButtons.forEach(b=>b.addEventListener('click',()=>{const [name,alt]=views[b.dataset.view],shot=$('product-screenshot');$('product-small').srcset=`assets/${name}-small.webp`;shot.src=`assets/${name}.png`;shot.alt=alt;press(viewButtons,b)}));
 
 // Motion loops: only the most visible one plays, and each can be paused.
 const loops=[...document.querySelectorAll('.loop video')].map(video=>{

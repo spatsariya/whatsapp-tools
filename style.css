@@ -63,12 +63,25 @@ button{font:inherit;color:inherit;cursor:pointer}
 .intro{max-width:680px;margin-bottom:clamp(28px,4vw,48px)}
 .intro p,.split p{margin-top:18px;color:var(--soft);max-width:34em}
 .split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,96px);align-items:center}
-.shot{margin:0;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#f7f8f7}
-.shot img{width:100%}
-.shot figcaption{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border-top:1px solid var(--line);background:#fff}
-.shot button,.people button{min-height:44px;padding:8px 18px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:16px;font-weight:500}
-.shot button:hover,.people button:hover{border-color:var(--forest)}
-.shot button[aria-pressed=true],.people button[aria-pressed=true]{background:var(--forest);border-color:var(--forest);color:#fff}
+.tour{display:grid;grid-template-columns:minmax(0,.5fr) minmax(0,1fr);grid-template-areas:'intro laptop' 'tabs laptop';grid-template-rows:auto 1fr;gap:24px clamp(24px,3vw,44px)}
+.tour .intro{grid-area:intro;margin:0}.tour .intro h2{font-size:clamp(31px,3vw,40px)}.tour .intro p{margin-top:12px}
+.tour-tabs{grid-area:tabs;align-self:start;display:grid;gap:2px;margin-left:-18px}
+.tour-tabs button{min-height:44px;padding:9px 18px;border:0;border-radius:16px;background:none;text-align:left;line-height:1.4}
+.tour-tabs strong{display:block;font:600 18px/1.4 Gabarito,Figtree,sans-serif}
+.tour-tabs span{display:none;text-wrap:pretty;font-size:15px;color:#24493a}
+.tour-tabs button:hover{background:#edf3ee}
+.tour-tabs button[aria-pressed=true]{background:var(--mint)}.tour-tabs button[aria-pressed=true] span{display:block}
+.laptop{grid-area:laptop;align-self:center;padding-inline:5%}
+.lid{border:clamp(7px,1vw,12px) solid #17211c;border-bottom-width:clamp(10px,1.3vw,16px);border-radius:clamp(14px,1.7vw,22px) clamp(14px,1.7vw,22px) 0 0;overflow:hidden;background:#17211c}
+.titlebar{display:flex;align-items:center;gap:7px;height:28px;padding:0 12px;background:#e4e9e5;color:var(--soft);font-size:13px;position:relative;border-radius:6px 6px 0 0}
+.titlebar i{width:11px;height:11px;border-radius:50%;background:#ec6a5e}.titlebar i:nth-child(2){background:#f4be4f}.titlebar i:nth-child(3){background:#61c454}
+.titlebar span{position:absolute;inset:0;text-align:center;line-height:28px}
+.lid img{width:100%;aspect-ratio:1424/921;object-fit:cover;object-position:top}
+.base{position:relative;height:clamp(11px,1.4vw,17px);margin-inline:-5.5%;border-radius:3px 3px 16px 16px;background:linear-gradient(#d9dfdb,#aab5ae)}
+.base::after{content:'';position:absolute;left:42%;right:42%;top:0;height:45%;border-radius:0 0 8px 8px;background:#96a29b}
+.people button{min-height:44px;padding:8px 18px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:16px;font-weight:500}
+.people button:hover{border-color:var(--forest)}
+.people button[aria-pressed=true]{background:var(--forest);border-color:var(--forest);color:#fff}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:44px}
 .facts p{margin-top:8px;font-size:16px;color:var(--soft)}
 
@@ -133,11 +146,14 @@ footer .fine{color:#b9d0c4;margin-top:10px}footer .fine img{display:inline-block
 @media(max-width:820px){
 .hero .wrap,.split,.faq{grid-template-columns:minmax(0,1fr)}
 .switching{grid-template-columns:minmax(0,1fr)}
+.tour{grid-template-columns:minmax(0,1fr);grid-template-areas:'intro' 'laptop' 'tabs'}.tour-tabs{margin:0}
+.tour-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.tour-tabs button{border:1px solid var(--line);padding:9px 12px;text-align:center}.tour-tabs button[aria-pressed=true]{border-color:var(--mint)}.tour-tabs strong{font-size:16px}.tour-tabs button[aria-pressed=true] span{display:none}
 #replies .reply{order:2}
 #menu-toggle{display:block}
 .js .top nav{display:none;position:absolute;inset:72px 0 auto;background:var(--forest);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 24px}
 .js .top nav.open{display:flex}.top nav a{font-size:18px;padding-block:12px}.top .nav-get{text-align:center;margin-top:10px}
 }
+@media(max-width:600px){.lid img{aspect-ratio:1}}
 @media(max-width:520px){
 body{font-size:16px}.facts,.switching .facts,.foot{grid-template-columns:1fr}.loop video{border-radius:22px}
 .spaces{height:478px}.space{width:86%;height:350px;border-radius:34px;padding:18px}.space[data-pos="1"]{left:7%}.space[data-pos="2"]{left:14%}
