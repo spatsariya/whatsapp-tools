@@ -52,9 +52,21 @@ You always review a message and press Send yourself. The app never sends message
 
 ![Broadcast Studio with a personalized message preview](assets/broadcast.png)
 
+**Campaign history and follow-ups**
+
+![Campaign history with sent and skipped counts and follow-up buttons](assets/campaign-history.png)
+
+**Choosing an account for a WhatsApp link**
+
+![Choose an account dialog listing three example accounts](assets/link-window.png)
+
 **Account settings**
 
 ![Account settings with individual permissions](assets/account-controls.png)
+
+**Backup and updates**
+
+![App preferences with backup and restore buttons](assets/backup.png)
 
 Screens show example accounts and contacts.
 
