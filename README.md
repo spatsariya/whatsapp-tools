@@ -41,10 +41,10 @@ Each release includes SHA-256 checksums so you can verify your download.
 - **Lower memory use.** Unload accounts you aren't using and keep their login for later.
 - **[Broadcast Studio](https://spatsariya.github.io/whatsapp-tools/broadcast-studio.html).** Import contacts, write one message and personalize it for each person.
 - **[Saved replies](https://spatsariya.github.io/whatsapp-tools/whatsapp-reply-templates.html).** Paste a message and get the matching reply, based on your keywords and hours, or let the app answer new one-to-one messages for you.
-- **AI agents.** Connect Claude Code, Codex or another MCP agent on your computer to manage accounts, lists, campaigns and rules.
+- **AI agents.** Connect Claude Code, Codex or another MCP agent on your computer to manage accounts, lists, campaigns and rules. With your permission it can also read chats and send messages to people and groups.
 - **Backups.** Save your lists, campaigns, templates and rules to a file, and restore them later.
 
-By default you review each message and press Send yourself. Automatic replies and sending by AI agents are off until you turn them on. Automated or bulk messages can get a WhatsApp account banned.
+By default you review each message and press Send yourself. Automatic replies, and reading chats or sending by AI agents, are off until you turn them on. Automated or bulk messages can get a WhatsApp account banned.
 
 <details>
 <summary><b>More screenshots</b></summary>
