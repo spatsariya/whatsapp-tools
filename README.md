@@ -40,10 +40,11 @@ Each release includes SHA-256 checksums so you can verify your download.
 - **Your choice of permissions.** Set notifications, camera and microphone for each account.
 - **Lower memory use.** Unload accounts you aren't using and keep their login for later.
 - **[Broadcast Studio](https://spatsariya.github.io/whatsapp-tools/broadcast-studio.html).** Import contacts, write one message and personalize it for each person.
-- **[Saved replies](https://spatsariya.github.io/whatsapp-tools/whatsapp-reply-templates.html).** Paste a message and get the matching reply, based on your keywords and hours.
+- **[Saved replies](https://spatsariya.github.io/whatsapp-tools/whatsapp-reply-templates.html).** Paste a message and get the matching reply, based on your keywords and hours, or let the app answer new one-to-one messages for you.
+- **AI agents.** Connect Claude Code, Codex or another MCP agent on your computer to manage accounts, lists, campaigns and rules.
 - **Backups.** Save your lists, campaigns, templates and rules to a file, and restore them later.
 
-You always review a message and press Send yourself. The app never sends messages automatically.
+By default you review each message and press Send yourself. Automatic replies and sending by AI agents are off until you turn them on. Automated or bulk messages can get a WhatsApp account banned.
 
 <details>
 <summary><b>More screenshots</b></summary>
@@ -78,7 +79,7 @@ Every feature is free for 30 days, with no payment details needed. After that, P
 
 ## Privacy
 
-Account labels, contact lists, templates and campaign history stay on your computer. WhatsApp Web talks to WhatsApp directly. Read the [privacy page](https://spatsariya.github.io/whatsapp-tools/privacy.html) for details.
+Account labels, contact lists, templates and campaign history are stored on your computer. WhatsApp Web talks to WhatsApp directly. If you connect an AI agent, its provider may receive the data it reads. Read the [privacy page](https://spatsariya.github.io/whatsapp-tools/privacy.html) for details.
 
 When you report an issue here, never include phone numbers, private messages, contact lists or licence keys. Issues are public.
 
