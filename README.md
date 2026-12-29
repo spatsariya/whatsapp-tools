@@ -1,40 +1,75 @@
-# WhatsApp Tools
+<p align="center">
+  <a href="https://spatsariya.github.io/whatsapp-tools/"><img src="assets/social.png" alt="WhatsApp Tools: all your WhatsApp accounts in one window" width="860"></a>
+</p>
 
-Public landing page and official direct-download release assets for WhatsApp Tools Desktop.
+<p align="center">
+  <a href="https://github.com/spatsariya/whatsapp-tools/releases/latest"><img src="https://img.shields.io/github/v/release/spatsariya/whatsapp-tools?label=version&color=164638" alt="Latest version"></a>
+  <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Mac%20%C2%B7%20Linux-2c6b58" alt="For Windows, Mac and Linux">
+  <img src="https://img.shields.io/badge/free%20trial-30%20days-2c6b58" alt="30-day free trial">
+</p>
 
-**Website:** https://spatsariya.github.io/whatsapp-tools/  
-**Downloads and release notes:** https://github.com/spatsariya/whatsapp-tools/releases/latest
+<p align="center">
+  <a href="https://github.com/spatsariya/whatsapp-tools/releases/latest"><b>Download</b></a> ·
+  <a href="https://spatsariya.github.io/whatsapp-tools/">Website</a> ·
+  <a href="https://spatsariya.github.io/whatsapp-tools/support.html">Support</a> ·
+  <a href="https://github.com/spatsariya/whatsapp-tools/issues">Report an issue</a>
+</p>
 
-## Public downloads
+WhatsApp Tools is a desktop app for people who use more than one WhatsApp account. Each account gets its own WhatsApp Web session, so you link it once and switch with a click.
 
-The latest verified public release at the time of this update is **v1.0.14**. Installers are available for:
+## Download
 
-- Windows x64: unsigned `.exe` installer (Windows may show SmartScreen).
-- macOS Apple Silicon: signed/notarized direct-download `.dmg`.
-- Linux x64: `.AppImage` and `.deb` packages.
+Get the file for your computer from the [latest release](https://github.com/spatsariya/whatsapp-tools/releases/latest):
 
-Download binaries only from a published release. Each release includes SHA-256 checksums. The Mac App Store release is separate and remains pending.
+| Computer | File ending in | Good to know |
+| --- | --- | --- |
+| **Windows**, 64-bit | `.exe` | Not signed yet, so SmartScreen may show a warning |
+| **Mac**, M1 or newer | `.dmg` | Signed and notarized |
+| **Linux**, 64-bit | `.AppImage` or `.deb` | Use `.deb` on Debian and Ubuntu |
 
-## New desktop release
+Each release includes SHA-256 checksums so you can verify your download.
 
-**v1.0.14 is published:** the desktop application now includes a right-click editing menu for editable message fields, searches, and other text areas. Windows x64, macOS Apple Silicon, and Linux x64 packages are available in the [public v1.0.14 release](https://github.com/spatsariya/whatsapp-tools/releases/tag/v1.0.14), along with SHA-256 checksum files. The private source repository remains private.
+**To get started:** open the app, choose **Add account**, then on your phone open WhatsApp → **Linked devices** → **Link a device** and scan the QR code.
 
-The website checks the public GitHub Releases API on load. It updates its displayed version, release notes and operating-system download links only when all four expected public packages have been uploaded. If GitHub is unavailable, the static v1.0.14 links remain in place.
+## What it does
 
-## Publishing
+![WhatsApp Tools with three example accounts](assets/workspace.png)
 
-GitHub Pages publishes the root of `main`, with HTTPS.
+- **Separate accounts.** Name, tag, search and reorder them, with unread counts in the sidebar.
+- **Your choice of permissions.** Set notifications, camera and microphone for each account.
+- **Lower memory use.** Unload accounts you aren't using and keep their login for later.
+- **[Broadcast Studio](https://spatsariya.github.io/whatsapp-tools/broadcast-studio.html).** Import contacts, write one message and personalize it for each person.
+- **[Saved replies](https://spatsariya.github.io/whatsapp-tools/whatsapp-reply-templates.html).** Paste a message and get the matching reply, based on your keywords and hours.
 
-The desktop development repository (`spatsariya/whatsapp-tools-desktop`) is private. Its build workflow runs tests and packages Windows, Linux and Apple Silicon versions, including production licensing configuration and Mac notarization checks. A release mirror requires a suitable `PUBLIC_RELEASE_TOKEN` secret with permission to create releases in this public repository. Only approved installers and checksums may be mirrored, **not** the private development source archive.
+You always review a message and press Send yourself. The app never sends messages automatically.
 
-For further releases, verify that the public release is non-draft and contains all expected downloadable packages. Verify public anonymous download access before promoting release claims.
+<details>
+<summary><b>More screenshots</b></summary>
 
-## Product
+**Broadcast Studio**
 
-WhatsApp Tools is an independent desktop client for multiple WhatsApp Web account workspaces. Broadcast Studio prepares messages for manual review and sending. It does not send messages automatically. The product is not affiliated with WhatsApp or Meta.
+![Broadcast Studio with a personalized message preview](assets/broadcast.png)
 
-Direct-download Premium activation in India is ₹500 after the 30-day trial. The Windows app is unsigned; macOS direct builds require signing and notarization. Licensing and purchase support: https://spatsariya.github.io/whatsapp-tools/support.html
+**Account settings**
 
-## SEO
+![Account settings with individual permissions](assets/account-controls.png)
 
-The repository includes SEO metadata, structured data, a sitemap, and guides. Keep static fallback version metadata accurate; the landing page also updates structured release version data at runtime when verified assets are available.
+Screens show example accounts and contacts.
+
+</details>
+
+## Price
+
+Every feature is free for 30 days, with no payment details needed. After that, Premium for direct downloads is ₹500 in India. The Mac App Store edition is still pending. If you've already paid, see [purchase and activation help](https://spatsariya.github.io/whatsapp-tools/support.html).
+
+## Privacy
+
+Account labels, contact lists, templates and campaign history stay on your computer. WhatsApp Web talks to WhatsApp directly. Read the [privacy page](https://spatsariya.github.io/whatsapp-tools/privacy.html) for details.
+
+When you report an issue here, never include phone numbers, private messages, contact lists or licence keys. Issues are public.
+
+---
+
+This repository holds the website and installers; the app's source is private. Maintainers can read the [publishing notes](docs/PUBLISHING.md).
+
+Independent software, not affiliated with WhatsApp or Meta. Developed by [Shivam Patsariya](https://imshivam.com) and [OmniCan Technologies](https://omnican.ca).
